@@ -1,0 +1,115 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pyc
+.Python
+
+# ========================
+# Virtual Environment
+# ========================
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# ========================
+# Distribution / Packaging
+# ========================
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+
+# ========================
+# Sensitive Data & Secrets
+# ========================
+*.env
+.env.*
+secrets.yaml
+secrets.json
+config.local.yaml
+
+# ========================
+# Database
+# ========================
+*.db
+*.sqlite
+*.sqlite3
+data/sentinel_vault.db
+
+# ========================
+# Vault & Encrypted Files
+# ========================
+data/vault/encrypted_files/
+data/vault/honeypot_files/
+vault-intrusion-system/data/vault/
+
+# ========================
+# AI Models (large binary files)
+# ========================
+*.h5
+*.pkl
+*.joblib
+*.model
+*.pt
+*.pth
+*.onnx
+vault-intrusion-system/data/models/
+
+# ========================
+# Logs
+# ========================
+*.log
+data/logs/
+vault-intrusion-system/data/logs/
+logs/
+
+# ========================
+# Authorized Users / Biometric Data
+# ========================
+vault-intrusion-system/data/authorized_users/
+
+# ========================
+# IDE & Editor
+# ========================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ========================
+# Testing & Coverage
+# ========================
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+
+# ========================
+# Jupyter Notebooks
+# ========================
+.ipynb_checkpoints/
+*.ipynb
+
+# ========================
+# OS
+# ========================
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/

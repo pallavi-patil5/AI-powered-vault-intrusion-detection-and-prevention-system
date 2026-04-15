@@ -1,0 +1,41 @@
+app:
+  name: "Sentinel Vault"
+  version: "1.0.0"
+  debug: true
+
+vault:
+  location: "./data/vault/encrypted_files"
+  honeypot_location: "./data/vault/honeypot_files"
+  encryption_algorithm: "AES-256-GCM"
+  key_derivation_iterations: 100000
+
+security:
+  mfa_required: false  # Disable for now to fix issues
+  facial_auth_required: false  # Disable facial recognition due to OpenCV issues
+  behavioral_monitoring: true
+  risk_thresholds:
+    low: 30
+    medium: 60
+    high: 80
+    critical: 90
+
+ai_models:
+  facial_model_path: "./data/models/facial_model.h5"
+  behavioral_model_path: "./data/models/behavioral_model.pkl"
+  ensemble_model_path: "./data/models/ensemble_model.joblib"
+  training_epochs: 50
+  confidence_threshold: 0.85
+
+alerts:
+  email_enabled: false
+  sms_enabled: false
+  desktop_enabled: true
+
+database:
+  connection_string: "sqlite:///data/sentinel_vault.db"
+  blockchain_logging: false
+
+logging:
+  level: "INFO"
+  file_path: "./data/logs/sentinel_vault.log"
+  max_file_size: "10MB"
